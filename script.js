@@ -5,7 +5,7 @@
 
 const students = [
   { name: "Hafidzul Furqan", age: 17, hobby: "Gaming & Badminton", quote: "Be better than yesterday.", image: "assets/images/student-01.png" },
-  { name: "Aisyah Nur Rahma", age: 17, hobby: "Reading & Music", quote: "Keep growing, keep glowing.", image: "assets/images/student-02.svg" },
+  { name: "RAJA MUHAMMAD RISKI ILHAM", age: 80, hobby: "nonton bokep sambil nyoli", quote: "Keep NYOLI", image: "assets/images/student-02.svg" },
   { name: "Kirana Dewi", age: 17, hobby: "Writing & Photography", quote: "Small steps still move forward.", image: "assets/images/student-03.svg" },
   { name: "Joshua Tanuwijaya", age: 17, hobby: "Gaming & Sports", quote: "Enjoy the process.", image: "assets/images/student-04.svg" },
   { name: "Dinda Ayu Lestari", age: 17, hobby: "Cooking & Drawing", quote: "Make today count.", image: "assets/images/student-05.svg" },
